@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>연락처 | 홍길동 포트폴리오</title>
+  <meta name="description" content="개발자 홍길동에게 협업 문의를 보낼 수 있는 연락처 페이지입니다.">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script defer src="./assets/js/main.js"></script>
+  <script defer src="./assets/js/config.js"></script>
+  <script defer src="./assets/js/contact.js"></script>
+</head>
+<body data-page="contact.html">
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">HGD<span>DEV</span></a>
+      <nav aria-label="메인 내비게이션">
+        <ul class="nav-list">
+          <li><a class="nav-link" data-nav="index.html" href="./index.html">홈</a></li>
+          <li><a class="nav-link" data-nav="about.html" href="./about.html">소개</a></li>
+          <li><a class="nav-link" data-nav="projects.html" href="./projects.html">프로젝트</a></li>
+          <li><a class="nav-link" data-nav="contact.html" href="./contact.html">연락처</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Let's Work Together</p>
+      <h1>연락처</h1>
+      <p class="lead">
+        프로젝트 협업이나 포지션 제안이 있다면 아래 폼으로 편하게 남겨 주세요.
+      </p>
+    </section>
+
+    <section class="contact-layout reveal">
+      <article class="panel">
+        <h2>문의 보내기</h2>
+        <p class="form-guide">
+          Formspree를 통해 메일을 수신합니다. `assets/js/config.js`의 `FORMSPREE_FORM_ID`만 교체하면 동작합니다.
+        </p>
+        <form id="contact-form" method="post" novalidate>
+          <div class="field">
+            <label for="name">이름</label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="홍길동">
+          </div>
+
+          <div class="field">
+            <label for="email">이메일</label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          </div>
+
+          <div class="field">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="6" required placeholder="문의 내용을 입력해 주세요."></textarea>
+          </div>
+
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="company">회사명(입력하지 마세요)</label>
+            <input id="company" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button id="submit-button" class="button button-primary" type="submit">메시지 보내기</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </article>
+
+      <aside class="panel">
+        <h2>다른 채널</h2>
+        <ul class="contact-list">
+          <!-- 교체 지점: 실제 링크/이메일로 교체하세요. -->
+          <li><span>이메일</span><a href="mailto:you@example.com">you@example.com</a></li>
+          <li><span>GitHub</span><a href="https://github.com/your-name" target="_blank" rel="noreferrer">github.com/your-name</a></li>
+          <li><span>LinkedIn</span><a href="https://linkedin.com/in/your-name" target="_blank" rel="noreferrer">linkedin.com/in/your-name</a></li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> 홍길동. Built for GitHub Pages.</p>
+      <a href="./projects.html">Projects</a>
+    </div>
+  </footer>
+</body>
+</html>
